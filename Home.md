@@ -1,3 +1,3 @@
 Welcome to the LearnWebhookTest wiki!
 
-Testing Azure web hooks
+Testing Azure web hooks. Yay!
